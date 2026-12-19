@@ -9,6 +9,8 @@
 git clone https://github.com/tutor-coder/cpcs202.git
 ```
 
+## التحميل بدون Git
+
 ![التحميل بدون Git](.github/download-zip.png)
 
 اضغط زر **Code** الأخضر، ثم **Download ZIP**.
