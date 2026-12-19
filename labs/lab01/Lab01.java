@@ -1,11 +1,8 @@
 /*
- * Lab 01
- *
- * LAB MATERIAL
- * CPCS202_Lab01_Elementary Programming I.pdf
- * Open the PDF for the lab instructions and exercises.
- *
- * Save this file, then run: java Lab01.java
+ * CPCS202 Lab 01: Elementary Programming I
+ * Name:
+ * ID:
+ * Section:
  */
 public class Lab01 {
     public static void main(String[] args) {

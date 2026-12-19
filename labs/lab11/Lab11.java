@@ -1,11 +1,8 @@
 /*
- * Lab 11
- *
- * LAB MATERIAL
- * CPCS202_Lab11.pdf
- * Open the PDF for the lab instructions and exercises.
- *
- * Save this file, then run: java Lab11.java
+ * CPCS202 Lab 11: Arrays (One Dimension) I
+ * Name:
+ * ID:
+ * Section:
  */
 public class Lab11 {
     public static void main(String[] args) {

@@ -1,11 +1,8 @@
 /*
- * Lab 04
- *
- * LAB MATERIAL
- * CPCS202_Lab04_Selection Statements II.pdf
- * Open the PDF for the lab instructions and exercises.
- *
- * Save this file, then run: java Lab04.java
+ * CPCS202 Lab 04: Selection Statements II
+ * Name:
+ * ID:
+ * Section:
  */
 public class Lab04 {
     public static void main(String[] args) {

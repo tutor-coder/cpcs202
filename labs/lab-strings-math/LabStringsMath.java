@@ -1,11 +1,8 @@
 /*
- * Characters, Strings, and Mathematical Functions
- *
- * LAB MATERIAL
- * StringsAndMath.pdf
- * Open the PDF for the lab instructions and exercises.
- *
- * Save this file, then run: java LabStringsMath.java
+ * CPCS202 Lab: Characters, Strings, and Mathematical Functions
+ * Name:
+ * ID:
+ * Section:
  */
 public class LabStringsMath {
     public static void main(String[] args) {
